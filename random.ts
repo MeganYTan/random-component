@@ -1,5 +1,5 @@
 import * as pulumi from "@pulumi/pulumi";
-import * as random from "@pulumi/random";
+import * as random from "./sdks/random";
 
 export interface RandomNameArgs {
   length?: number;       // optional; defaults below
