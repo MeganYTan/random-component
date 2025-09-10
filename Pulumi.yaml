@@ -1,0 +1,13 @@
+name: randomname
+displayName: Random Name (Any TF)
+description: A Pulumi component that generates a random name via the Any Terraform Provider (hashicorp/random).
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+packages:
+  random:
+    source: terraform-provider
+    version: 0.13.0
+    parameters:
+      - hashicorp/random
